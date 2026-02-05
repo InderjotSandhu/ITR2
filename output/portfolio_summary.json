@@ -1,0 +1,105 @@
+{
+  "extractionDate": "2025-11-23T21:28:48.498Z",
+  "portfolioSummary": [
+    {
+      "fundName": "HDFC Mutual Fund",
+      "costValue": 1084979.8,
+      "marketValue": 1502317.23
+    },
+    {
+      "fundName": "ICICI Prudential Mutual Fund",
+      "costValue": 678204.23,
+      "marketValue": 1030818.83
+    },
+    {
+      "fundName": "Tata Mutual Fund",
+      "costValue": 1012112.07,
+      "marketValue": 1592798.52
+    },
+    {
+      "fundName": "SBI Mutual Fund",
+      "costValue": 683522.8,
+      "marketValue": 972610.76
+    },
+    {
+      "fundName": "Aditya Birla Sun Life Mutual Fund",
+      "costValue": 302253.56,
+      "marketValue": 343095.94
+    },
+    {
+      "fundName": "Kotak Mutual Fund",
+      "costValue": 2495874.62,
+      "marketValue": 3183969.58
+    },
+    {
+      "fundName": "DSP Mutual Fund",
+      "costValue": 488944.02,
+      "marketValue": 556126.91
+    },
+    {
+      "fundName": "Bandhan Mutual Fund",
+      "costValue": 30000,
+      "marketValue": 49159.07
+    },
+    {
+      "fundName": "Franklin Templeton Mutual Fund",
+      "costValue": 0,
+      "marketValue": 0
+    },
+    {
+      "fundName": "Mahindra Manulife Mutual Fund",
+      "costValue": 65000,
+      "marketValue": 111207.29
+    },
+    {
+      "fundName": "PGIM INDIA MUTUAL FUND",
+      "costValue": 25000,
+      "marketValue": 38142.97
+    },
+    {
+      "fundName": "Quant MF",
+      "costValue": 852802.1,
+      "marketValue": 966565.53
+    },
+    {
+      "fundName": "AXIS Mutual Fund",
+      "costValue": 0,
+      "marketValue": 0
+    },
+    {
+      "fundName": "UTI Mutual Fund",
+      "costValue": 110000,
+      "marketValue": 122637.51
+    },
+    {
+      "fundName": "Mirae Asset Mutual Fund",
+      "costValue": 0,
+      "marketValue": 0
+    },
+    {
+      "fundName": "Invesco Mutual Fund",
+      "costValue": 737325,
+      "marketValue": 1022985.82
+    },
+    {
+      "fundName": "Sundaram Mutual Fund",
+      "costValue": 256166.32,
+      "marketValue": 419049.25
+    },
+    {
+      "fundName": "Edelweiss Mutual Fund",
+      "costValue": 635000,
+      "marketValue": 897838.47
+    },
+    {
+      "fundName": "Nippon India Mutual Fund",
+      "costValue": 0,
+      "marketValue": 0
+    }
+  ],
+  "total": {
+    "costValue": 9457184.52,
+    "marketValue": 12809323.67
+  },
+  "fundCount": 19
+}
